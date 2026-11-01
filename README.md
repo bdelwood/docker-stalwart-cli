@@ -6,6 +6,5 @@ CLI, [`stalwart-cli`](https://github.com/stalwartlabs/cli).
 ## Usage
 
 ```sh
-docker run --rm ghcr.io/bdelwood/stalwart-cli:v1.0.8 --help
+docker run --rm ghcr.io/bdelwood/stalwart-cli:v1.0.14 --help
 ```
-
